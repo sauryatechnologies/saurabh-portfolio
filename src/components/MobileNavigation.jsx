@@ -7,6 +7,7 @@ const navigationItems = [
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Independent Projects", href: "#independent-projects" },
   { label: "Expertise", href: "#expertise" },
   { label: "Contact", href: "#contact" },
 ];
