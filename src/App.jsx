@@ -1,6 +1,7 @@
 import Skills from "./sections/Skills";
 import Experience from "./sections/Experience";
 import Projects from "./sections/Projects";
+import IndependentProjects from "./sections/IndependentProjects";
 import Expertise from "./sections/Expertise";
 import Contact from "./sections/Contact";
 import ScrollReveal from "./components/ScrollReveal";
@@ -54,6 +55,9 @@ function App() {
             </a>
             <a href="#projects" className="nav-link">
               Projects
+            </a>
+            <a href="#independent-projects" className="nav-link">
+              Independent Projects
             </a>
             <a href="#expertise" className="nav-link">
               Expertise
@@ -453,6 +457,7 @@ function App() {
       <Skills />
       <Experience />
       <Projects />
+      <IndependentProjects />
       <Expertise />
       <Contact />
     </main>
